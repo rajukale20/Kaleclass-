@@ -1,0 +1,1 @@
+start "" "file:///G:/Prayog/Creative_id/Webpages/go.html"
